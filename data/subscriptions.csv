@@ -1,0 +1,5 @@
+SubscriptionID,CustomerID,PlanName,Amount,BillingCycle
+101,1,Basic,10,Monthly
+102,2,Pro,25,Monthly
+103,3,Standard,15,Monthly
+104,3,Premium,20,Monthly

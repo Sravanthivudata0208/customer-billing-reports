@@ -1,0 +1,5 @@
+[
+    {"CustomerID": 1, "PaymentID": 101, "AmountPaid": 10, "Date": "2026-03-01"},
+    {"CustomerID": 2, "PaymentID": 102, "AmountPaid": 25, "Date": "2026-03-02"},
+    {"CustomerID": 3, "PaymentID": 103, "AmountPaid": 15, "Date": "2026-03-03"}
+]
